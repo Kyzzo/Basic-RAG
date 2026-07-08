@@ -1,0 +1,12 @@
+Stack:
+Python
+    -dedicated code environment
+Streamlit (frontend)
+Qdrant
+    -local running vector DB
+Ingest
+    -Orchestration and observability
+LlamaIndex
+    -Ingesting PDFs
+OpenAi
+    -Ai components
